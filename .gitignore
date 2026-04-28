@@ -1,0 +1,9 @@
+node_modules/
+_check-screenshots/
+_screenshot_check.py
+_process_images.py
+*.log
+.DS_Store
+Thumbs.db
+*.pyc
+__pycache__/
